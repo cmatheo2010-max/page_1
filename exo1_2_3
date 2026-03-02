@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- Déclare le type de document -->
+<html lang="fr"> <!-- Racine de la page, langue française -->
+<head> <!-- En-tête invisible (informations) --> <meta charset="UTF-8"> <!-- Encodage des caractères (accents) --> 
+<title>Ma mon premier programme sur github</title><!-- Titre dans l'onglet du navigateur -->
+</head>
+<body> 
+<!-- Corps visible de la page 1 --> j'apprends les bases du langage html
+<!-- Corps visible de la page 2 --> l'html est le squelette du programme
+<!-- Corps visible de la page 3 --> mon premier jour de stage
+</body>
+<p> l'html et le css sont tout les deux <strong> des langages de bases<strong> l'html<em> pose les bases du programme</em> et le css le style
+du programme en ajoutant de la couleurs ou des motifs </p>
+<!-- Lien externe, ouvre dans un nouvel onglet --> 
+<a href="https://www.google.fr" target="_blank"> Visiter Google </a>
+<!-- Lien vers une autre page du site --> <a href="contact.html">Notre page contact</a>
+<!-- Lien email --> <a href="mailto:contact@jonas-browser.fr"> Envoyer un email </a>
+<!-- Image locale (dans le même dossier) --> <img src="logo.png" alt="Logo de l'entreprise" width="200">
+<!-- Image en ligne (URL) --> <img src="https://via.placeholder.com/300x200" alt="Image placeholder" width="300" height="200">
+<!-- Image cliquable (lien + image) --> <a href="https://jonas-browser.fr"> <img src="logo.png" alt="Aller sur notre site"> </a>
+</html>
+
